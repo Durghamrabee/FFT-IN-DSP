@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+build/
+*.spec.log
+*.aux
+*.log
+*.out
+*.toc
+
+.venv/
+dist/
+release/
+.env
+.pytest_cache/
